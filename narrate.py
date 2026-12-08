@@ -122,7 +122,7 @@ BASE_URL = "https://andrewcws.github.io/quiet-trails-packs/audio"
 SHOW_TITLE = "Quiet Trails"
 SHOW_DESCRIPTION = ("Short adventure stories about the places we go. "
                     "Made for the car.")
-SHOW_AUTHOR = "The Hicks family"
+SHOW_AUTHOR = "Wonder & Do"
 SHOW_IMAGE = "cover.jpg"        # 1400x1400 min, sits next to index.xml
 SEASON = 1                      # bump this per trip
 SEASON_NAME = "Ganguddy"
